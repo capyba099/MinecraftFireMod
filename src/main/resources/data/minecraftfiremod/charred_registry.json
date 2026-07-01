@@ -1,0 +1,852 @@
+{
+  "entries": [
+    {
+      "source": "acacia_button",
+      "charred": "charred_acacia_button"
+    },
+    {
+      "source": "acacia_door",
+      "charred": "charred_acacia_door"
+    },
+    {
+      "source": "acacia_fence",
+      "charred": "charred_acacia_fence"
+    },
+    {
+      "source": "acacia_fence_gate",
+      "charred": "charred_acacia_fence_gate"
+    },
+    {
+      "source": "acacia_hanging_sign",
+      "charred": "charred_acacia_hanging_sign"
+    },
+    {
+      "source": "acacia_log",
+      "charred": "charred_acacia_log"
+    },
+    {
+      "source": "acacia_planks",
+      "charred": "charred_acacia_planks"
+    },
+    {
+      "source": "acacia_pressure_plate",
+      "charred": "charred_acacia_pressure_plate"
+    },
+    {
+      "source": "acacia_sign",
+      "charred": "charred_acacia_sign"
+    },
+    {
+      "source": "acacia_slab",
+      "charred": "charred_acacia_slab"
+    },
+    {
+      "source": "acacia_stairs",
+      "charred": "charred_acacia_stairs"
+    },
+    {
+      "source": "acacia_trapdoor",
+      "charred": "charred_acacia_trapdoor"
+    },
+    {
+      "source": "acacia_wood",
+      "charred": "charred_acacia_wood"
+    },
+    {
+      "source": "bamboo_block",
+      "charred": "charred_bamboo_block"
+    },
+    {
+      "source": "bamboo_button",
+      "charred": "charred_bamboo_button"
+    },
+    {
+      "source": "bamboo_door",
+      "charred": "charred_bamboo_door"
+    },
+    {
+      "source": "bamboo_fence",
+      "charred": "charred_bamboo_fence"
+    },
+    {
+      "source": "bamboo_fence_gate",
+      "charred": "charred_bamboo_fence_gate"
+    },
+    {
+      "source": "bamboo_hanging_sign",
+      "charred": "charred_bamboo_hanging_sign"
+    },
+    {
+      "source": "bamboo_mosaic",
+      "charred": "charred_bamboo_mosaic"
+    },
+    {
+      "source": "bamboo_mosaic_slab",
+      "charred": "charred_bamboo_mosaic_slab"
+    },
+    {
+      "source": "bamboo_mosaic_stairs",
+      "charred": "charred_bamboo_mosaic_stairs"
+    },
+    {
+      "source": "bamboo_planks",
+      "charred": "charred_bamboo_planks"
+    },
+    {
+      "source": "bamboo_pressure_plate",
+      "charred": "charred_bamboo_pressure_plate"
+    },
+    {
+      "source": "bamboo_sign",
+      "charred": "charred_bamboo_sign"
+    },
+    {
+      "source": "bamboo_slab",
+      "charred": "charred_bamboo_slab"
+    },
+    {
+      "source": "bamboo_stairs",
+      "charred": "charred_bamboo_stairs"
+    },
+    {
+      "source": "bamboo_trapdoor",
+      "charred": "charred_bamboo_trapdoor"
+    },
+    {
+      "source": "birch_button",
+      "charred": "charred_birch_button"
+    },
+    {
+      "source": "birch_door",
+      "charred": "charred_birch_door"
+    },
+    {
+      "source": "birch_fence",
+      "charred": "charred_birch_fence"
+    },
+    {
+      "source": "birch_fence_gate",
+      "charred": "charred_birch_fence_gate"
+    },
+    {
+      "source": "birch_hanging_sign",
+      "charred": "charred_birch_hanging_sign"
+    },
+    {
+      "source": "birch_log",
+      "charred": "charred_birch_log"
+    },
+    {
+      "source": "birch_planks",
+      "charred": "charred_birch_planks"
+    },
+    {
+      "source": "birch_pressure_plate",
+      "charred": "charred_birch_pressure_plate"
+    },
+    {
+      "source": "birch_sign",
+      "charred": "charred_birch_sign"
+    },
+    {
+      "source": "birch_slab",
+      "charred": "charred_birch_slab"
+    },
+    {
+      "source": "birch_stairs",
+      "charred": "charred_birch_stairs"
+    },
+    {
+      "source": "birch_trapdoor",
+      "charred": "charred_birch_trapdoor"
+    },
+    {
+      "source": "birch_wood",
+      "charred": "charred_birch_wood"
+    },
+    {
+      "source": "bookshelf",
+      "charred": "charred_bookshelf"
+    },
+    {
+      "source": "cartography_table",
+      "charred": "charred_cartography_table"
+    },
+    {
+      "source": "cherry_button",
+      "charred": "charred_cherry_button"
+    },
+    {
+      "source": "cherry_door",
+      "charred": "charred_cherry_door"
+    },
+    {
+      "source": "cherry_fence",
+      "charred": "charred_cherry_fence"
+    },
+    {
+      "source": "cherry_fence_gate",
+      "charred": "charred_cherry_fence_gate"
+    },
+    {
+      "source": "cherry_hanging_sign",
+      "charred": "charred_cherry_hanging_sign"
+    },
+    {
+      "source": "cherry_log",
+      "charred": "charred_cherry_log"
+    },
+    {
+      "source": "cherry_planks",
+      "charred": "charred_cherry_planks"
+    },
+    {
+      "source": "cherry_pressure_plate",
+      "charred": "charred_cherry_pressure_plate"
+    },
+    {
+      "source": "cherry_sign",
+      "charred": "charred_cherry_sign"
+    },
+    {
+      "source": "cherry_slab",
+      "charred": "charred_cherry_slab"
+    },
+    {
+      "source": "cherry_stairs",
+      "charred": "charred_cherry_stairs"
+    },
+    {
+      "source": "cherry_trapdoor",
+      "charred": "charred_cherry_trapdoor"
+    },
+    {
+      "source": "cherry_wood",
+      "charred": "charred_cherry_wood"
+    },
+    {
+      "source": "chest",
+      "charred": "charred_chest"
+    },
+    {
+      "source": "composter",
+      "charred": "charred_composter"
+    },
+    {
+      "source": "crafting_table",
+      "charred": "charred_crafting_table"
+    },
+    {
+      "source": "crimson_button",
+      "charred": "charred_crimson_button"
+    },
+    {
+      "source": "crimson_door",
+      "charred": "charred_crimson_door"
+    },
+    {
+      "source": "crimson_fence",
+      "charred": "charred_crimson_fence"
+    },
+    {
+      "source": "crimson_fence_gate",
+      "charred": "charred_crimson_fence_gate"
+    },
+    {
+      "source": "crimson_hanging_sign",
+      "charred": "charred_crimson_hanging_sign"
+    },
+    {
+      "source": "crimson_hyphae",
+      "charred": "charred_crimson_hyphae"
+    },
+    {
+      "source": "crimson_planks",
+      "charred": "charred_crimson_planks"
+    },
+    {
+      "source": "crimson_pressure_plate",
+      "charred": "charred_crimson_pressure_plate"
+    },
+    {
+      "source": "crimson_sign",
+      "charred": "charred_crimson_sign"
+    },
+    {
+      "source": "crimson_slab",
+      "charred": "charred_crimson_slab"
+    },
+    {
+      "source": "crimson_stairs",
+      "charred": "charred_crimson_stairs"
+    },
+    {
+      "source": "crimson_stem",
+      "charred": "charred_crimson_stem"
+    },
+    {
+      "source": "crimson_trapdoor",
+      "charred": "charred_crimson_trapdoor"
+    },
+    {
+      "source": "dark_oak_button",
+      "charred": "charred_dark_oak_button"
+    },
+    {
+      "source": "dark_oak_door",
+      "charred": "charred_dark_oak_door"
+    },
+    {
+      "source": "dark_oak_fence",
+      "charred": "charred_dark_oak_fence"
+    },
+    {
+      "source": "dark_oak_fence_gate",
+      "charred": "charred_dark_oak_fence_gate"
+    },
+    {
+      "source": "dark_oak_hanging_sign",
+      "charred": "charred_dark_oak_hanging_sign"
+    },
+    {
+      "source": "dark_oak_log",
+      "charred": "charred_dark_oak_log"
+    },
+    {
+      "source": "dark_oak_planks",
+      "charred": "charred_dark_oak_planks"
+    },
+    {
+      "source": "dark_oak_pressure_plate",
+      "charred": "charred_dark_oak_pressure_plate"
+    },
+    {
+      "source": "dark_oak_sign",
+      "charred": "charred_dark_oak_sign"
+    },
+    {
+      "source": "dark_oak_slab",
+      "charred": "charred_dark_oak_slab"
+    },
+    {
+      "source": "dark_oak_stairs",
+      "charred": "charred_dark_oak_stairs"
+    },
+    {
+      "source": "dark_oak_trapdoor",
+      "charred": "charred_dark_oak_trapdoor"
+    },
+    {
+      "source": "dark_oak_wood",
+      "charred": "charred_dark_oak_wood"
+    },
+    {
+      "source": "fletching_table",
+      "charred": "charred_fletching_table"
+    },
+    {
+      "source": "jukebox",
+      "charred": "charred_jukebox"
+    },
+    {
+      "source": "jungle_button",
+      "charred": "charred_jungle_button"
+    },
+    {
+      "source": "jungle_door",
+      "charred": "charred_jungle_door"
+    },
+    {
+      "source": "jungle_fence",
+      "charred": "charred_jungle_fence"
+    },
+    {
+      "source": "jungle_fence_gate",
+      "charred": "charred_jungle_fence_gate"
+    },
+    {
+      "source": "jungle_hanging_sign",
+      "charred": "charred_jungle_hanging_sign"
+    },
+    {
+      "source": "jungle_log",
+      "charred": "charred_jungle_log"
+    },
+    {
+      "source": "jungle_planks",
+      "charred": "charred_jungle_planks"
+    },
+    {
+      "source": "jungle_pressure_plate",
+      "charred": "charred_jungle_pressure_plate"
+    },
+    {
+      "source": "jungle_sign",
+      "charred": "charred_jungle_sign"
+    },
+    {
+      "source": "jungle_slab",
+      "charred": "charred_jungle_slab"
+    },
+    {
+      "source": "jungle_stairs",
+      "charred": "charred_jungle_stairs"
+    },
+    {
+      "source": "jungle_trapdoor",
+      "charred": "charred_jungle_trapdoor"
+    },
+    {
+      "source": "jungle_wood",
+      "charred": "charred_jungle_wood"
+    },
+    {
+      "source": "ladder",
+      "charred": "charred_ladder"
+    },
+    {
+      "source": "lectern",
+      "charred": "charred_lectern"
+    },
+    {
+      "source": "loom",
+      "charred": "charred_loom"
+    },
+    {
+      "source": "mangrove_button",
+      "charred": "charred_mangrove_button"
+    },
+    {
+      "source": "mangrove_door",
+      "charred": "charred_mangrove_door"
+    },
+    {
+      "source": "mangrove_fence",
+      "charred": "charred_mangrove_fence"
+    },
+    {
+      "source": "mangrove_fence_gate",
+      "charred": "charred_mangrove_fence_gate"
+    },
+    {
+      "source": "mangrove_hanging_sign",
+      "charred": "charred_mangrove_hanging_sign"
+    },
+    {
+      "source": "mangrove_log",
+      "charred": "charred_mangrove_log"
+    },
+    {
+      "source": "mangrove_planks",
+      "charred": "charred_mangrove_planks"
+    },
+    {
+      "source": "mangrove_pressure_plate",
+      "charred": "charred_mangrove_pressure_plate"
+    },
+    {
+      "source": "mangrove_roots",
+      "charred": "charred_mangrove_roots"
+    },
+    {
+      "source": "mangrove_sign",
+      "charred": "charred_mangrove_sign"
+    },
+    {
+      "source": "mangrove_slab",
+      "charred": "charred_mangrove_slab"
+    },
+    {
+      "source": "mangrove_stairs",
+      "charred": "charred_mangrove_stairs"
+    },
+    {
+      "source": "mangrove_trapdoor",
+      "charred": "charred_mangrove_trapdoor"
+    },
+    {
+      "source": "mangrove_wood",
+      "charred": "charred_mangrove_wood"
+    },
+    {
+      "source": "note_block",
+      "charred": "charred_note_block"
+    },
+    {
+      "source": "oak_button",
+      "charred": "charred_oak_button"
+    },
+    {
+      "source": "oak_door",
+      "charred": "charred_oak_door"
+    },
+    {
+      "source": "oak_fence",
+      "charred": "charred_oak_fence"
+    },
+    {
+      "source": "oak_fence_gate",
+      "charred": "charred_oak_fence_gate"
+    },
+    {
+      "source": "oak_hanging_sign",
+      "charred": "charred_oak_hanging_sign"
+    },
+    {
+      "source": "oak_log",
+      "charred": "charred_oak_log"
+    },
+    {
+      "source": "oak_planks",
+      "charred": "charred_oak_planks"
+    },
+    {
+      "source": "oak_pressure_plate",
+      "charred": "charred_oak_pressure_plate"
+    },
+    {
+      "source": "oak_sign",
+      "charred": "charred_oak_sign"
+    },
+    {
+      "source": "oak_slab",
+      "charred": "charred_oak_slab"
+    },
+    {
+      "source": "oak_stairs",
+      "charred": "charred_oak_stairs"
+    },
+    {
+      "source": "oak_trapdoor",
+      "charred": "charred_oak_trapdoor"
+    },
+    {
+      "source": "oak_wood",
+      "charred": "charred_oak_wood"
+    },
+    {
+      "source": "smithing_table",
+      "charred": "charred_smithing_table"
+    },
+    {
+      "source": "spruce_button",
+      "charred": "charred_spruce_button"
+    },
+    {
+      "source": "spruce_door",
+      "charred": "charred_spruce_door"
+    },
+    {
+      "source": "spruce_fence",
+      "charred": "charred_spruce_fence"
+    },
+    {
+      "source": "spruce_fence_gate",
+      "charred": "charred_spruce_fence_gate"
+    },
+    {
+      "source": "spruce_hanging_sign",
+      "charred": "charred_spruce_hanging_sign"
+    },
+    {
+      "source": "spruce_log",
+      "charred": "charred_spruce_log"
+    },
+    {
+      "source": "spruce_planks",
+      "charred": "charred_spruce_planks"
+    },
+    {
+      "source": "spruce_pressure_plate",
+      "charred": "charred_spruce_pressure_plate"
+    },
+    {
+      "source": "spruce_sign",
+      "charred": "charred_spruce_sign"
+    },
+    {
+      "source": "spruce_slab",
+      "charred": "charred_spruce_slab"
+    },
+    {
+      "source": "spruce_stairs",
+      "charred": "charred_spruce_stairs"
+    },
+    {
+      "source": "spruce_trapdoor",
+      "charred": "charred_spruce_trapdoor"
+    },
+    {
+      "source": "spruce_wood",
+      "charred": "charred_spruce_wood"
+    },
+    {
+      "source": "stripped_acacia_log",
+      "charred": "charred_stripped_acacia_log"
+    },
+    {
+      "source": "stripped_acacia_wood",
+      "charred": "charred_stripped_acacia_wood"
+    },
+    {
+      "source": "stripped_bamboo_block",
+      "charred": "charred_stripped_bamboo_block"
+    },
+    {
+      "source": "stripped_birch_log",
+      "charred": "charred_stripped_birch_log"
+    },
+    {
+      "source": "stripped_birch_wood",
+      "charred": "charred_stripped_birch_wood"
+    },
+    {
+      "source": "stripped_cherry_log",
+      "charred": "charred_stripped_cherry_log"
+    },
+    {
+      "source": "stripped_cherry_wood",
+      "charred": "charred_stripped_cherry_wood"
+    },
+    {
+      "source": "stripped_crimson_hyphae",
+      "charred": "charred_stripped_crimson_hyphae"
+    },
+    {
+      "source": "stripped_crimson_stem",
+      "charred": "charred_stripped_crimson_stem"
+    },
+    {
+      "source": "stripped_dark_oak_log",
+      "charred": "charred_stripped_dark_oak_log"
+    },
+    {
+      "source": "stripped_dark_oak_wood",
+      "charred": "charred_stripped_dark_oak_wood"
+    },
+    {
+      "source": "stripped_jungle_log",
+      "charred": "charred_stripped_jungle_log"
+    },
+    {
+      "source": "stripped_jungle_wood",
+      "charred": "charred_stripped_jungle_wood"
+    },
+    {
+      "source": "stripped_mangrove_log",
+      "charred": "charred_stripped_mangrove_log"
+    },
+    {
+      "source": "stripped_mangrove_wood",
+      "charred": "charred_stripped_mangrove_wood"
+    },
+    {
+      "source": "stripped_oak_log",
+      "charred": "charred_stripped_oak_log"
+    },
+    {
+      "source": "stripped_oak_wood",
+      "charred": "charred_stripped_oak_wood"
+    },
+    {
+      "source": "stripped_spruce_log",
+      "charred": "charred_stripped_spruce_log"
+    },
+    {
+      "source": "stripped_spruce_wood",
+      "charred": "charred_stripped_spruce_wood"
+    },
+    {
+      "source": "stripped_warped_hyphae",
+      "charred": "charred_stripped_warped_hyphae"
+    },
+    {
+      "source": "stripped_warped_stem",
+      "charred": "charred_stripped_warped_stem"
+    },
+    {
+      "source": "trapped_chest",
+      "charred": "charred_trapped_chest"
+    },
+    {
+      "source": "warped_button",
+      "charred": "charred_warped_button"
+    },
+    {
+      "source": "warped_door",
+      "charred": "charred_warped_door"
+    },
+    {
+      "source": "warped_fence",
+      "charred": "charred_warped_fence"
+    },
+    {
+      "source": "warped_fence_gate",
+      "charred": "charred_warped_fence_gate"
+    },
+    {
+      "source": "warped_hanging_sign",
+      "charred": "charred_warped_hanging_sign"
+    },
+    {
+      "source": "warped_hyphae",
+      "charred": "charred_warped_hyphae"
+    },
+    {
+      "source": "warped_planks",
+      "charred": "charred_warped_planks"
+    },
+    {
+      "source": "warped_pressure_plate",
+      "charred": "charred_warped_pressure_plate"
+    },
+    {
+      "source": "warped_sign",
+      "charred": "charred_warped_sign"
+    },
+    {
+      "source": "warped_slab",
+      "charred": "charred_warped_slab"
+    },
+    {
+      "source": "warped_stairs",
+      "charred": "charred_warped_stairs"
+    },
+    {
+      "source": "warped_stem",
+      "charred": "charred_warped_stem"
+    },
+    {
+      "source": "warped_trapdoor",
+      "charred": "charred_warped_trapdoor"
+    },
+    {
+      "source": "white_wool",
+      "charred": "charred_white_wool"
+    },
+    {
+      "source": "orange_wool",
+      "charred": "charred_orange_wool"
+    },
+    {
+      "source": "magenta_wool",
+      "charred": "charred_magenta_wool"
+    },
+    {
+      "source": "light_blue_wool",
+      "charred": "charred_light_blue_wool"
+    },
+    {
+      "source": "yellow_wool",
+      "charred": "charred_yellow_wool"
+    },
+    {
+      "source": "lime_wool",
+      "charred": "charred_lime_wool"
+    },
+    {
+      "source": "pink_wool",
+      "charred": "charred_pink_wool"
+    },
+    {
+      "source": "gray_wool",
+      "charred": "charred_gray_wool"
+    },
+    {
+      "source": "light_gray_wool",
+      "charred": "charred_light_gray_wool"
+    },
+    {
+      "source": "cyan_wool",
+      "charred": "charred_cyan_wool"
+    },
+    {
+      "source": "purple_wool",
+      "charred": "charred_purple_wool"
+    },
+    {
+      "source": "blue_wool",
+      "charred": "charred_blue_wool"
+    },
+    {
+      "source": "brown_wool",
+      "charred": "charred_brown_wool"
+    },
+    {
+      "source": "green_wool",
+      "charred": "charred_green_wool"
+    },
+    {
+      "source": "red_wool",
+      "charred": "charred_red_wool"
+    },
+    {
+      "source": "black_wool",
+      "charred": "charred_black_wool"
+    },
+    {
+      "source": "white_carpet",
+      "charred": "charred_white_carpet"
+    },
+    {
+      "source": "orange_carpet",
+      "charred": "charred_orange_carpet"
+    },
+    {
+      "source": "magenta_carpet",
+      "charred": "charred_magenta_carpet"
+    },
+    {
+      "source": "light_blue_carpet",
+      "charred": "charred_light_blue_carpet"
+    },
+    {
+      "source": "yellow_carpet",
+      "charred": "charred_yellow_carpet"
+    },
+    {
+      "source": "lime_carpet",
+      "charred": "charred_lime_carpet"
+    },
+    {
+      "source": "pink_carpet",
+      "charred": "charred_pink_carpet"
+    },
+    {
+      "source": "gray_carpet",
+      "charred": "charred_gray_carpet"
+    },
+    {
+      "source": "light_gray_carpet",
+      "charred": "charred_light_gray_carpet"
+    },
+    {
+      "source": "cyan_carpet",
+      "charred": "charred_cyan_carpet"
+    },
+    {
+      "source": "purple_carpet",
+      "charred": "charred_purple_carpet"
+    },
+    {
+      "source": "blue_carpet",
+      "charred": "charred_blue_carpet"
+    },
+    {
+      "source": "brown_carpet",
+      "charred": "charred_brown_carpet"
+    },
+    {
+      "source": "green_carpet",
+      "charred": "charred_green_carpet"
+    },
+    {
+      "source": "red_carpet",
+      "charred": "charred_red_carpet"
+    },
+    {
+      "source": "black_carpet",
+      "charred": "charred_black_carpet"
+    }
+  ]
+}

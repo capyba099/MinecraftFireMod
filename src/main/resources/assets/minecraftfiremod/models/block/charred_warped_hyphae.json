@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "minecraftfiremod:block/charred/warped_hyphae",
+    "end": "minecraftfiremod:block/charred/warped_hyphae"
+  }
+}

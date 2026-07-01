@@ -1,5 +1,7 @@
 {
   "variants": {
-    "": { "model": "minecraftfiremod:block/charred_oak_log" }
+    "": {
+      "model": "minecraftfiremod:block/charred_oak_log"
+    }
   }
 }

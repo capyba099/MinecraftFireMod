@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "minecraftfiremod:block/charred/crimson_stairs"
+  }
+}

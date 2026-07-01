@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/snow_height5",
+  "textures": {
+    "texture": "minecraftfiremod:block/ash_layer"
+  }
+}

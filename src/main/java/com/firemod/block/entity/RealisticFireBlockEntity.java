@@ -92,6 +92,9 @@ public class RealisticFireBlockEntity extends BlockEntity {
 		}
 		int age = state.getValue(com.firemod.block.RealisticFireBlock.AGE);
 		if (age > 12 && random.nextInt(4) == 0) {
+			if (level instanceof ServerLevel serverLevel) {
+				com.firemod.fire.AshSpawnHelper.onFireBurnedOut(serverLevel, pos);
+			}
 			level.removeBlock(pos, false);
 		}
 	}

@@ -39,7 +39,7 @@ public class RealisticFireBlock extends BaseFireBlock implements EntityBlock {
 	);
 
 	public static final IntegerProperty STAGE = IntegerProperty.create("stage", 0, 2);
-	public static final IntegerProperty FRAME = IntegerProperty.create("frame", 0, 15);
+	public static final IntegerProperty FRAME = IntegerProperty.create("frame", 0, 31);
 	public static final IntegerProperty AGE = BlockStateProperties.AGE_15;
 	public static final BooleanProperty NORTH = PipeBlock.NORTH;
 	public static final BooleanProperty EAST = PipeBlock.EAST;
@@ -97,7 +97,7 @@ public class RealisticFireBlock extends BaseFireBlock implements EntityBlock {
 
 	@Override
 	public RenderShape getRenderShape(BlockState state) {
-		return RenderShape.MODEL;
+		return RenderShape.INVISIBLE;
 	}
 
 	@Override
@@ -121,7 +121,7 @@ public class RealisticFireBlock extends BaseFireBlock implements EntityBlock {
 		fireEntity.tickSpread(level, pos, state, random);
 
 		int stage = fireEntity.getStage();
-		int frame = (int) ((level.getGameTime() / 2L) % 16L);
+		int frame = (int) ((level.getGameTime() / 2L) % 32L);
 		BlockState updated = state
 			.setValue(STAGE, stage)
 			.setValue(FRAME, frame)
@@ -137,6 +137,7 @@ public class RealisticFireBlock extends BaseFireBlock implements EntityBlock {
 		}
 
 		if (fireEntity.shouldBurnOut(state, random)) {
+			com.firemod.fire.AshSpawnHelper.onFireBurnedOut(level, pos);
 			level.removeBlock(pos, false);
 		}
 	}

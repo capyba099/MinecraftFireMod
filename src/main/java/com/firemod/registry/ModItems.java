@@ -3,7 +3,6 @@ package com.firemod.registry;
 import com.firemod.MinecraftFireMod;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
-import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 
 public final class ModItems {
@@ -15,19 +14,7 @@ public final class ModItems {
 	}
 
 	public static void register() {
-		registerBlockItem(ModBlocks.CHARRED_OAK_PLANKS);
-		registerBlockItem(ModBlocks.CHARRED_OAK_LOG);
-		registerBlockItem(ModBlocks.CHARRED_SPRUCE_PLANKS);
-		registerBlockItem(ModBlocks.CHARRED_BIRCH_PLANKS);
-		registerBlockItem(ModBlocks.CHARRED_GENERIC);
-	}
-
-	private static void registerBlockItem(net.minecraft.world.level.block.Block block) {
-		Registry.register(
-			BuiltInRegistries.ITEM,
-			MinecraftFireMod.id(BuiltInRegistries.BLOCK.getKey(block).getPath()),
-			new BlockItem(block, new Item.Properties())
-		);
+		ModBlocks.registerAshItems();
 	}
 
 	private static Item register(String name, Item item) {

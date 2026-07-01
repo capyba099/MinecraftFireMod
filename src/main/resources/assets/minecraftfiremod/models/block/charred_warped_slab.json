@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "minecraftfiremod:block/charred/warped_slab"
+  }
+}

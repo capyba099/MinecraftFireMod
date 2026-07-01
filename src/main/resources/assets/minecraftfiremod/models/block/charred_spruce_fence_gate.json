@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_fence_gate",
+  "textures": {
+    "texture": "minecraftfiremod:block/charred/spruce_fence_gate"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "minecraftfiremod:block/charred/acacia_stairs"
+  }
+}

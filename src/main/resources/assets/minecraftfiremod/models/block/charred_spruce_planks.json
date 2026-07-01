@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "minecraftfiremod:block/charred_spruce_planks"
+    "all": "minecraftfiremod:block/charred/spruce_planks"
   }
 }

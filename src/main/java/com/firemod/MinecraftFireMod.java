@@ -5,6 +5,7 @@ import com.firemod.fire.CharTransformation;
 import com.firemod.registry.ModBlockEntities;
 import com.firemod.registry.ModBlocks;
 import com.firemod.registry.ModItems;
+import com.firemod.registry.ModParticles;
 import net.fabricmc.api.ModInitializer;
 import net.minecraft.resources.ResourceLocation;
 import org.slf4j.Logger;
@@ -16,10 +17,11 @@ public class MinecraftFireMod implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
-		CharTransformation.init();
 		ModBlocks.register();
 		ModItems.register();
 		ModBlockEntities.register();
+		ModParticles.register();
+		CharTransformation.init();
 		FireEventHandler.register();
 
 		LOGGER.info("MinecraftFireMod initialized — realistic fire enabled");

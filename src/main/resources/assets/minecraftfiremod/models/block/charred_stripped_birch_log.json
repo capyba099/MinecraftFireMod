@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "minecraftfiremod:block/charred/stripped_birch_log",
+    "end": "minecraftfiremod:block/charred/stripped_birch_log"
+  }
+}
