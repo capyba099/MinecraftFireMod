@@ -1,0 +1,31 @@
+.gradle
+build/
+out/
+bin/
+run/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.launch
+.settings/
+.classpath
+.project
+
+# Fabric
+remappedSrc/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Java
+*.class
+*.log
+hs_err_pid*
+
+# Keep wrapper jar
+!gradle/wrapper/gradle-wrapper.jar

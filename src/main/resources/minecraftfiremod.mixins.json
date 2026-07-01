@@ -1,0 +1,9 @@
+{
+	"required": true,
+	"package": "com.firemod.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": ["FireBlockMixin", "ItemEntityMixin"],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

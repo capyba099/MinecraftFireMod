@@ -1,0 +1,22 @@
+{
+	"schemaVersion": 1,
+	"id": "minecraftfiremod",
+	"version": "${version}",
+	"name": "Realistic Fire Mod",
+	"description": "Realistic fire with animated textures, gradual ignition, and charred blocks/items instead of destruction.",
+	"authors": ["MinecraftFireMod"],
+	"license": "MIT",
+	"icon": "assets/minecraftfiremod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.firemod.MinecraftFireMod"],
+		"client": ["com.firemod.client.MinecraftFireModClient"]
+	},
+	"mixins": ["minecraftfiremod.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

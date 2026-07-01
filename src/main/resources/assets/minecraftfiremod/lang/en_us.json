@@ -1,0 +1,11 @@
+{
+  "block.minecraftfiremod.realistic_fire": "Realistic Fire",
+  "block.minecraftfiremod.charred_oak_planks": "Charred Oak Planks",
+  "block.minecraftfiremod.charred_oak_log": "Charred Oak Log",
+  "block.minecraftfiremod.charred_spruce_planks": "Charred Spruce Planks",
+  "block.minecraftfiremod.charred_birch_planks": "Charred Birch Planks",
+  "block.minecraftfiremod.charred_generic": "Charred Block",
+  "item.minecraftfiremod.charred_stick": "Charred Stick",
+  "item.minecraftfiremod.charred_coal": "Charred Coal",
+  "item.minecraftfiremod.charred_remains": "Charred Remains"
+}

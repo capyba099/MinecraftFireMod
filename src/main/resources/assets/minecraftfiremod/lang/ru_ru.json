@@ -1,0 +1,11 @@
+{
+  "block.minecraftfiremod.realistic_fire": "Реалистичный огонь",
+  "block.minecraftfiremod.charred_oak_planks": "Обугленные дубовые доски",
+  "block.minecraftfiremod.charred_oak_log": "Обугленное дубовое бревно",
+  "block.minecraftfiremod.charred_spruce_planks": "Обугленные еловые доски",
+  "block.minecraftfiremod.charred_birch_planks": "Обугленные берёзовые доски",
+  "block.minecraftfiremod.charred_generic": "Обугленный блок",
+  "item.minecraftfiremod.charred_stick": "Обугленная палка",
+  "item.minecraftfiremod.charred_coal": "Обугленный уголь",
+  "item.minecraftfiremod.charred_remains": "Обугленные остатки"
+}
