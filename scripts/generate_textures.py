@@ -164,33 +164,10 @@ def generate_ash_particle(size: int = 8) -> Image.Image:
 
 
 def model_parent(name: str) -> str:
-    if "stairs" in name:
-        return "minecraft:block/stairs"
-    if "slab" in name:
-        return "minecraft:block/slab"
-    if "fence_gate" in name:
-        return "minecraft:block/template_fence_gate"
-    if "fence" in name:
-        return "minecraft:block/fence_inventory"
-    if any(k in name for k in ("log", "stem", "hyphae", "bamboo_block")) and "stripped" in name or any(
-        k in name for k in ("log", "stem", "hyphae", "bamboo_block")
-    ):
-        if "planks" not in name and "mosaic" not in name:
-            return "minecraft:block/cube_column"
     return "minecraft:block/cube_all"
 
 
 def model_texture_key(parent: str) -> str:
-    if parent == "minecraft:block/cube_column":
-        return "side"
-    if parent == "minecraft:block/stairs":
-        return "bottom"
-    if parent == "minecraft:block/slab":
-        return "bottom"
-    if parent == "minecraft:block/template_fence_gate":
-        return "texture"
-    if parent == "minecraft:block/fence_inventory":
-        return "texture"
     return "all"
 
 
@@ -225,9 +202,6 @@ def main():
         parent = model_parent(source)
         tex_key = model_texture_key(parent)
         textures = {tex_key: tex_path}
-        if parent == "minecraft:block/cube_column":
-            textures["end"] = tex_path
-            textures["side"] = tex_path
 
         write_json(MODELS / f"{char_name}.json", {"parent": parent, "textures": textures})
         write_json(ITEM_MODELS / f"{char_name}.json", {"parent": f"minecraftfiremod:block/{char_name}"})

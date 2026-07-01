@@ -1,7 +1,6 @@
 {
-  "parent": "minecraft:block/cube_column",
+  "parent": "minecraft:block/cube_all",
   "textures": {
-    "side": "minecraftfiremod:block/charred/dark_oak_log",
-    "end": "minecraftfiremod:block/charred/dark_oak_log"
+    "all": "minecraftfiremod:block/charred/dark_oak_log"
   }
 }

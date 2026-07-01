@@ -1,6 +1,6 @@
 {
-  "parent": "minecraft:block/template_fence_gate",
+  "parent": "minecraft:block/cube_all",
   "textures": {
-    "texture": "minecraftfiremod:block/charred/spruce_fence_gate"
+    "all": "minecraftfiremod:block/charred/spruce_fence_gate"
   }
 }

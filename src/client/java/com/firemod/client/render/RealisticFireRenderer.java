@@ -7,6 +7,7 @@ import com.mojang.blaze3d.vertex.VertexConsumer;
 import com.mojang.math.Axis;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.renderer.MultiBufferSource;
+import net.minecraft.client.renderer.RenderType;
 import net.minecraft.client.renderer.blockentity.BlockEntityRenderer;
 import net.minecraft.client.renderer.blockentity.BlockEntityRendererProvider;
 import net.minecraft.resources.ResourceLocation;
@@ -40,16 +41,18 @@ public class RealisticFireRenderer implements BlockEntityRenderer<RealisticFireB
 			shader.safeGetUniform("GameTime").set((float) gameTime + partialTick);
 			shader.safeGetUniform("FireIntensity").set(intensity);
 		}
+
+		RenderType renderType = ModRenderTypes.realisticFire(texture);
 		RenderSystem.setShaderTexture(0, texture);
 
 		poseStack.pushPose();
 		poseStack.translate(0.5, 0.0, 0.5);
-		VertexConsumer consumer = bufferSource.getBuffer(ModRenderTypes.realisticFire());
 		float scale = 1.05f + stage * 0.08f;
 		poseStack.scale(scale, scale, scale);
 
 		for (int rotation = 0; rotation < 4; rotation++) {
 			poseStack.mulPose(Axis.YP.rotationDegrees(rotation * 45.0f));
+			VertexConsumer consumer = bufferSource.getBuffer(renderType);
 			drawQuad(poseStack.last().pose(), consumer, packedLight, 0.95f, stage);
 			poseStack.mulPose(Axis.YP.rotationDegrees(-rotation * 45.0f));
 		}
@@ -58,7 +61,7 @@ public class RealisticFireRenderer implements BlockEntityRenderer<RealisticFireB
 			poseStack.pushPose();
 			poseStack.translate(0.0, 0.15, 0.0);
 			poseStack.scale(0.65f, 0.65f, 0.65f);
-			VertexConsumer coreConsumer = bufferSource.getBuffer(ModRenderTypes.realisticFire());
+			VertexConsumer coreConsumer = bufferSource.getBuffer(renderType);
 			drawQuad(poseStack.last().pose(), coreConsumer, packedLight, 1.2f, stage + 1);
 			poseStack.popPose();
 		}

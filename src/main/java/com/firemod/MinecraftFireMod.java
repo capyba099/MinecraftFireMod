@@ -7,6 +7,7 @@ import com.firemod.registry.ModBlocks;
 import com.firemod.registry.ModItems;
 import com.firemod.registry.ModParticles;
 import net.fabricmc.api.ModInitializer;
+import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.resources.ResourceLocation;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -17,6 +18,10 @@ public class MinecraftFireMod implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
+		String version = FabricLoader.getInstance().getModContainer(MOD_ID)
+			.map(container -> container.getMetadata().getVersion().getFriendlyString())
+			.orElse("unknown");
+		LOGGER.info("Starting Realistic Fire Mod v{}", version);
 		ModBlocks.register();
 		ModItems.register();
 		ModBlockEntities.register();

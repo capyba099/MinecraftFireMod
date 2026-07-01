@@ -1,6 +1,6 @@
 {
-  "parent": "minecraft:block/fence_inventory",
+  "parent": "minecraft:block/cube_all",
   "textures": {
-    "texture": "minecraftfiremod:block/charred/crimson_fence"
+    "all": "minecraftfiremod:block/charred/crimson_fence"
   }
 }

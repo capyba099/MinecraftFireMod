@@ -1,7 +1,6 @@
 {
-  "parent": "minecraft:block/cube_column",
+  "parent": "minecraft:block/cube_all",
   "textures": {
-    "side": "minecraftfiremod:block/charred/mangrove_log",
-    "end": "minecraftfiremod:block/charred/mangrove_log"
+    "all": "minecraftfiremod:block/charred/mangrove_log"
   }
 }

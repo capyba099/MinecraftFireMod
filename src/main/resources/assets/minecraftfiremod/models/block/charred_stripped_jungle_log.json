@@ -1,7 +1,6 @@
 {
-  "parent": "minecraft:block/cube_column",
+  "parent": "minecraft:block/cube_all",
   "textures": {
-    "side": "minecraftfiremod:block/charred/stripped_jungle_log",
-    "end": "minecraftfiremod:block/charred/stripped_jungle_log"
+    "all": "minecraftfiremod:block/charred/stripped_jungle_log"
   }
 }

@@ -34,6 +34,7 @@ public final class CharredBlockRegistry {
 			return;
 		}
 		bootstrapped = true;
+		MinecraftFireMod.LOGGER.info("Loading charred block registry...");
 
 		try (var reader = new InputStreamReader(
 			MinecraftFireMod.class.getClassLoader().getResourceAsStream("data/minecraftfiremod/charred_registry.json"),

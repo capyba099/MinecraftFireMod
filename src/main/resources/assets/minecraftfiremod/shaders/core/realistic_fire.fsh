@@ -15,6 +15,7 @@ uniform vec4 FogColor;
 in vec4 vertexColor;
 in vec2 texCoord0;
 in vec2 texCoord2;
+in float vertexDistance;
 
 out vec4 fragColor;
 
@@ -39,7 +40,7 @@ void main() {
     vec2 distort = vec2(
         noise(uv * 6.0 + vec2(t, 0.0)) - 0.5,
         noise(uv * 8.0 + vec2(0.0, t * 1.3)) - 0.5
-    ) * 0.04;
+    ) * 0.035;
 
     vec4 tex = texture(Sampler0, uv + distort);
     float flicker = 0.85 + 0.15 * sin(t * 8.0 + uv.y * 12.0);
@@ -57,5 +58,5 @@ void main() {
     float dist = length(vec2(0.5) - uv);
     finalColor.rgb += vec3(0.15, 0.05, 0.0) * (1.0 - dist) * heat;
 
-    fragColor = linear_fog(finalColor, gl_FragCoord.z, FogStart, FogEnd, FogColor);
+    fragColor = linear_fog(finalColor, vertexDistance, FogStart, FogEnd, FogColor);
 }

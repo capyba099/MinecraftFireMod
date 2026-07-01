@@ -1,7 +1,9 @@
 {
 	"required": true,
+	"minVersion": "0.8",
 	"package": "com.firemod.mixin",
 	"compatibilityLevel": "JAVA_21",
+	"refmap": "minecraftfiremod-refmap.json",
 	"mixins": ["FireBlockMixin", "ItemEntityMixin"],
 	"injectors": {
 		"defaultRequire": 1

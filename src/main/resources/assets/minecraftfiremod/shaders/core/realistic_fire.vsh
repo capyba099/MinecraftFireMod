@@ -11,9 +11,12 @@ uniform mat4 ProjMat;
 out vec4 vertexColor;
 out vec2 texCoord0;
 out vec2 texCoord2;
+out float vertexDistance;
 
 void main() {
-    gl_Position = ProjMat * ModelViewMat * vec4(Position, 1.0);
+    vec4 pos = ProjMat * ModelViewMat * vec4(Position, 1.0);
+    gl_Position = pos;
+    vertexDistance = length(pos.xyz);
     vertexColor = Color;
     texCoord0 = UV0;
     texCoord2 = UV2;

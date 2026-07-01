@@ -1,6 +1,6 @@
 {
-  "parent": "minecraft:block/template_fence_gate",
+  "parent": "minecraft:block/cube_all",
   "textures": {
-    "texture": "minecraftfiremod:block/charred/acacia_fence_gate"
+    "all": "minecraftfiremod:block/charred/acacia_fence_gate"
   }
 }

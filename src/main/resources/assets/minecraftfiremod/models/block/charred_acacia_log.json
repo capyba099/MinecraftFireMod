@@ -1,7 +1,6 @@
 {
-  "parent": "minecraft:block/cube_column",
+  "parent": "minecraft:block/cube_all",
   "textures": {
-    "side": "minecraftfiremod:block/charred/acacia_log",
-    "end": "minecraftfiremod:block/charred/acacia_log"
+    "all": "minecraftfiremod:block/charred/acacia_log"
   }
 }

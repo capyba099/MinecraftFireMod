@@ -1,6 +1,6 @@
 {
-  "parent": "minecraft:block/stairs",
+  "parent": "minecraft:block/cube_all",
   "textures": {
-    "bottom": "minecraftfiremod:block/charred/mangrove_stairs"
+    "all": "minecraftfiremod:block/charred/mangrove_stairs"
   }
 }
